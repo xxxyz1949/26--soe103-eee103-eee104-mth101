@@ -16,3 +16,5 @@ This repository contains solutions only. It does not include original exam paper
 
 Each file is named by paper and lists answers by question number, for example `Q1(a)`.
 Open the original paper from the university library if you need the question itself.
+
+Several published library PDFs omit earlier pages. Those missing questions are left unanswered.

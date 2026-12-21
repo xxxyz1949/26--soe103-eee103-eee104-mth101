@@ -3,6 +3,10 @@
 Solutions only. Question papers are not stored here.
 
 - [2025/26 Semester 1 Final](2025-26-s1-final.md)
+- [2025/26 Semester 1 Resit](2025-26-s1-resit.md)
+- [2024/25 Semester 1 Final](2024-25-s1-final.md)
+- [2024/25 Semester 1 Resit](2024-25-s1-resit.md)
 - [2023/24 Semester 2 Final](2023-24-s2-final.md)
+- [2023/24 Semester 2 Resit](2023-24-s2-resit.md)
 
-The 2025/26 published PDF is missing the pages before Question 2, so Question 1 is not answered. The 2023/24 file is kept because that paper’s later questions were readable when the newer Semester 1 export was incomplete.
+The 2025/26 and 2024/25 published PDFs are missing the earlier pages, so the unread questions are not answered. The 2023/24 Semester 2 resit PDF does not print the Question 1 multiple-choice items. The 2023/24 Semester 2 final also omits the Question 1 multiple-choice items. The 2025/26 Semester 1 resit PDF is also missing paper page 10.
