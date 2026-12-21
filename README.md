@@ -1,22 +1,61 @@
-# Course solutions
+# 课程解答
 
-Independent worked solutions for past papers.
+这里是往年试卷的独立解答。
 
-The solutions are written in Chinese for a beginner. Each file starts with a table of final answers, then gives the conventions, the rules used, and the working.
+解答用中文写成，面向初学者。每份文件先用表列出最终答案，再写约定、所用知识和解题过程。
 
-This repository contains solutions only. It does not include original exam papers, question text, figures, or PDFs.
+本仓库只放解答，不放试卷原文、原图或 PDF。
 
-## Courses
+## 课程
 
 - [EEE103](eee103/)
-- SOE103
 - [EEE104](eee104/)
-- [CPT109](cpt109/)
+- [CPT109 = SOE103](cpt109/)
 - [MTH101](mth101/)
 
-## How to read a solution
+CPT109 与 SOE103 是同一门课，解答在 `cpt109/`。
 
-Each file is named by paper and lists answers by question number, for example `Q1(a)`.
-Open the original paper from the university library if you need the question itself.
+## 如何阅读
 
-Several published library PDFs omit earlier pages. Those missing questions are left unanswered.
+文件按试卷命名，题号对应原卷，例如 `Q1(a)`。需要看题目时，请打开学校图书馆里的原卷。
+
+有几份已发布的 PDF 缺了前面的页。这些缺页题目不作答。
+
+## 题型规律
+
+下面只归纳这几门课反复出现的题型，不复述题目。
+
+### EEE103
+
+- 节点分析，并计算电流和功率。
+- 戴维南等效或诺顿等效，以及最大功率传输。
+- 运算放大器、比较器，以及一阶电路的暂态。
+- 交流电路的相量、阻抗和功率。
+
+### EEE104
+
+- 逻辑化简，常用卡诺图得到最简与或式，再画出门电路。
+- 由文字条件做组合逻辑设计，包括真值表和比较器。
+- 锁存器、触发器，以及按波形读出的状态变化。
+- 计数器、移位寄存器和多路选择器。
+- 缺页上的选择题不作答。
+
+### CPT109 = SOE103
+
+- 选择题：概念、程序输出、指针、结构和文件。
+- 程序填空：数组、随机数、链表或栈。
+- 程序改错：找出错误行并改正。
+- 编程题：字符串、数组、链表、文件和递归。
+
+### MTH101 / MTH101TC
+
+- 复数、解析函数，以及调和共轭。
+- 围道积分和留数。
+- 泰勒级数和洛朗级数。
+- 拉普拉斯变换，用来解初值问题。
+- 微分方程，以及用贝塞尔函数表示的解。
+- 前面的选择题或填空如果缺页，不作答。MTH101TC 的书面题通常从解析函数开始。
+
+## 联系
+
+微信：`includestxyz`（加 v）
