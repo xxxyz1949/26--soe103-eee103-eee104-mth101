@@ -2,6 +2,8 @@
 
 Independent worked solutions for past papers.
 
+The solutions are written in Chinese for a beginner. Each file starts with a table of final answers, then gives the conventions, the rules used, and the working.
+
 This repository contains solutions only. It does not include original exam papers, question text, figures, or PDFs.
 
 ## Courses
